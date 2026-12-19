@@ -9,14 +9,14 @@ from typing import List, Dict, Any
 class DoctorRecommender:
     def __init__(self):
         self.groq_api_key = os.environ.get("GROQ_API_KEY")
-        self.mapmyindia_api_key = "e1b32f5449044ccb7d8d769324931a9f"
-        
+        self.mapmyindia_api_key = os.environ.get("MAPMYINDIA_API_KEY")
+
     def get_doctor_recommendations(self, diagnosis: str) -> List[Dict[str, Any]]:
         """Get doctor recommendations based on diagnosis using AI"""
-        
+
         prompt = f"""
         Based on the medical diagnosis: "{diagnosis}"
-        
+
         Provide specific doctor recommendations in JSON format:
         {{
             "recommendations": [
@@ -28,16 +28,16 @@ class DoctorRecommender:
                 }}
             ]
         }}
-        
+
         Focus on practical, actionable recommendations.
         """
-        
+
         try:
             headers = {
                 "Authorization": f"Bearer {self.groq_api_key}",
                 "Content-Type": "application/json"
             }
-            
+
             data = {
                 "model": "llama3-8b-8192",
                 "messages": [
@@ -47,28 +47,28 @@ class DoctorRecommender:
                 "temperature": 0.3,
                 "max_tokens": 500
             }
-            
+
             response = requests.post(
                 "https://api.groq.com/openai/v1/chat/completions",
                 headers=headers,
                 json=data
             )
-            
+
             result = response.json()
             content = result['choices'][0]['message']['content']
-            
+
             # Parse JSON response
             recommendations = json.loads(content)
             return recommendations.get('recommendations', [])
-            
+
         except Exception as e:
             # Fallback recommendations
             return self._get_fallback_recommendations(diagnosis)
-    
+
     def _get_fallback_recommendations(self, diagnosis: str) -> List[Dict[str, Any]]:
         """Fallback recommendations when API fails"""
         diagnosis_lower = diagnosis.lower()
-        
+
         if any(word in diagnosis_lower for word in ['skin', 'acne', 'rash', 'eczema']):
             return [
                 {
@@ -96,24 +96,24 @@ class DoctorRecommender:
                     "reason": "Initial consultation for proper diagnosis and referral"
                 }
             ]
-    
+
     def get_nearby_hospitals(self, location: str = "Chennai") -> List[Dict[str, Any]]:
         """Get nearby hospitals using MapMyIndia API"""
-        
+
         try:
             # MapMyIndia API endpoint for nearby hospitals
             url = "https://atlas.mapmyindia.com/api/places/nearby/json"
-            
+
             params = {
                 "keywords": "hospital",
                 "refLocation": "13.0827,80.2707",  # Chennai coordinates
                 "radius": 5000,  # 5km radius
-                "access_token": "e1b32f5449044ccb7d8d769324931a9f"
+                "access_token": self.mapmyindia_api_key
             }
-            
+
             response = requests.get(url, params=params)
             data = response.json()
-            
+
             hospitals = []
             if 'suggestedLocations' in data:
                 for place in data['suggestedLocations'][:5]:  # Top 5 hospitals
@@ -125,13 +125,13 @@ class DoctorRecommender:
                         "rating": 4.0,
                         "distance": f"{place.get('distance', 0)/1000:.1f} km"
                     })
-            
+
             return hospitals
-            
+
         except Exception as e:
             # Fallback hospital data
             return self._get_fallback_hospitals()
-    
+
     def _get_fallback_hospitals(self) -> List[Dict[str, Any]]:
         """Fallback hospital data when API fails"""
         return [
@@ -160,19 +160,19 @@ class DoctorRecommender:
                 "distance": "5.7 km"
             }
         ]
-    
+
     def format_recommendations(self, recommendations: List[Dict], hospitals: List[Dict]) -> str:
         """Format recommendations and hospitals for display"""
-        
+
         output = "🏥 **DOCTOR RECOMMENDATIONS & HOSPITALS**\n\n"
-        
+
         # Doctor recommendations
         output += "**🩺 Recommended Specialists:**\n"
         for rec in recommendations:
             urgency_emoji = "🔴" if rec['urgency'] == 'urgent' else "🟡" if rec['urgency'] == 'soon' else "🟢"
             output += f"{urgency_emoji} **{rec['doctor_type']}** ({rec['specialty']})\n"
             output += f"   Reason: {rec['reason']}\n\n"
-        
+
         # Nearby hospitals
         output += "**🏥 Nearby Hospitals:**\n"
         for hospital in hospitals[:3]:  # Show top 3
@@ -182,7 +182,7 @@ class DoctorRecommender:
             output += f"   ⭐ Rating: {hospital['rating']}/5\n"
             output += f"   🏥 Specialties: {', '.join(hospital['specialties'])}\n"
             output += f"   📏 Distance: {hospital['distance']}\n\n"
-        
+
         return output
 
 # Global instance

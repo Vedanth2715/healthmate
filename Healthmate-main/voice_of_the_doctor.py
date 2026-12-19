@@ -47,7 +47,6 @@ def text_to_speech_with_gtts(input_text, output_filepath):
 
 
 input_text="Heloo"
-#ext_to_speech_with_gtts(input_text=input_text, output_filepath="gtts_testing_autoplay.mp3")
 
 
 def text_to_speech_with_elevenlabs(input_text, output_filepath):

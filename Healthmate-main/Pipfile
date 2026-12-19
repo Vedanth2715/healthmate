@@ -5,6 +5,8 @@ name = "pypi"
 
 [packages]
 groq = "*"
+python-dotenv = "*"
+requests = "*"
 speechrecognition = "*"
 pydub = "*"
 pyaudio = "*"

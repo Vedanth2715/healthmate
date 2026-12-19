@@ -3,8 +3,13 @@ load_dotenv()
 
 #UI with Gradio
 import os
+import sys
+from pathlib import Path
 import gradio as gr
-import json
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from brain_of_the_doctor import encode_image, analyze_image_with_query
 from voice_of_the_patient import record_audio, transcribe_with_groq
@@ -14,20 +19,20 @@ from location_service import location_service
 
 load_dotenv()
 
-system_prompt="""You have to act as a professional doctor, i know you are not but this is for learning purpose. 
-            What's in this image?. Do you find anything wrong with it medically? 
-            If you make a differential, suggest some remedies for them. Donot add any numbers or special characters in 
+system_prompt="""You have to act as a professional doctor, i know you are not but this is for learning purpose.
+            What's in this image?. Do you find anything wrong with it medically?
+            If you make a differential, suggest some remedies for them. Donot add any numbers or special characters in
             your response. Your response should be in one long paragraph. Also always answer as if you are answering to a real person.
-            
+
             Donot say 'In the image I see' but say 'With what I see, I think you have ....'
-            Dont respond as an AI model in markdown, your answer should mimic that of an actual doctor not an AI bot, 
+            Dont respond as an AI model in markdown, your answer should mimic that of an actual doctor not an AI bot,
             Keep your answer concise (max 2 sentences). No preamble, start your answer right away please. """
 
 def format_doctor_recommendations(doctors_list):
     """Format doctor recommendations for display."""
     if not doctors_list:
         return "No doctors found nearby for your condition."
-    
+
     formatted = "Nearby Doctor Recommendations:\n\n"
     for i, doctor in enumerate(doctors_list, 1):
         formatted += f"{i}. **{doctor['name']}**\n"
@@ -35,7 +40,7 @@ def format_doctor_recommendations(doctors_list):
         formatted += f"   Location: {doctor['city']}\n"
         formatted += f"   Distance: {doctor['distance_km']} km\n"
         formatted += f"   Contact: {doctor['contact']}\n\n"
-    
+
     return formatted.strip()
 
 def process_inputs(audio_filepath, image_filepath, max_distance_km=50, use_location=True):
@@ -48,7 +53,7 @@ def process_inputs(audio_filepath, image_filepath, max_distance_km=50, use_locat
 
     try:
         speech_to_text_output = transcribe_with_groq(
-            GROQ_API_KEY=os.environ.get("GROQ_API_KEY"), 
+            GROQ_API_KEY=os.environ.get("GROQ_API_KEY"),
             audio_filepath=audio_filepath,
             stt_model="whisper-large-v3"
         )
@@ -59,8 +64,8 @@ def process_inputs(audio_filepath, image_filepath, max_distance_km=50, use_locat
     # Handle the image input
     if image_filepath:
         doctor_response = analyze_image_with_query(
-            query=system_prompt + speech_to_text_output, 
-            encoded_image=encode_image(image_filepath), 
+            query=system_prompt + speech_to_text_output,
+            encoded_image=encode_image(image_filepath),
             model="meta-llama/llama-4-scout-17b-16e-instruct"
         )
     else:
@@ -69,7 +74,7 @@ def process_inputs(audio_filepath, image_filepath, max_distance_km=50, use_locat
     # Get location information
     location_info = location_service.get_location_info()
     location_status = f"Location: {location_info['coordinates'] if location_info['coordinates'] else 'Using default (Bangalore)'}"
-    
+
     # Get location-based doctor recommendations
     if use_location:
         recommendations = recommend_doctors_by_location(
@@ -83,14 +88,14 @@ def process_inputs(audio_filepath, image_filepath, max_distance_km=50, use_locat
 
     # Generate voice response
     voice_of_doctor = text_to_speech_with_elevenlabs(
-        input_text=doctor_response, 
+        input_text=doctor_response,
         output_filepath="final.mp3"
-    ) 
+    )
 
     return (
-        speech_to_text_output, 
-        doctor_response, 
-        formatted_recommendations, 
+        speech_to_text_output,
+        doctor_response,
+        formatted_recommendations,
         "final.mp3",
         location_status
     )
