@@ -1,0 +1,80 @@
+[
+  { "name": "Dr. Prakash Shetty", "specialty": "Cardiology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201001" },
+  { "name": "Dr. Kavita Rao", "specialty": "Dermatology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201002" },
+  { "name": "Dr. Manjunath Pai", "specialty": "Orthopedics", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201003" },
+  { "name": "Dr. Rekha D'Souza", "specialty": "Pediatrics", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201004" },
+  { "name": "Dr. Arun Kumar", "specialty": "General Medicine", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201005" },
+
+  { "name": "Dr. Sneha Shetty", "specialty": "Gynecology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201006" },
+  { "name": "Dr. Rajesh Naik", "specialty": "Neurology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201007" },
+  { "name": "Dr. Asha Rao", "specialty": "ENT", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201008" },
+  { "name": "Dr. Nithin D'Souza", "specialty": "Psychiatry", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201009" },
+  { "name": "Dr. Geetha Nayak", "specialty": "Endocrinology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201010" },
+
+  { "name": "Dr. Ajay Shetty", "specialty": "Urology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201011" },
+  { "name": "Dr. Priya Fernandes", "specialty": "Oncology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201012" },
+  { "name": "Dr. Vivek Pai", "specialty": "Nephrology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201013" },
+  { "name": "Dr. Shilpa Shenoy", "specialty": "Pulmonology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201014" },
+  { "name": "Dr. Ramesh Bhat", "specialty": "Gastroenterology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201015" },
+
+  { "name": "Dr. Deepa Nayak", "specialty": "Rheumatology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201016" },
+  { "name": "Dr. Varun Shetty", "specialty": "Hematology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201017" },
+  { "name": "Dr. Anita Rao", "specialty": "Ophthalmology", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201018" },
+  { "name": "Dr. Kiran Kumar", "specialty": "Dental", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201019" },
+  { "name": "Dr. Latha D'Souza", "specialty": "Physiotherapy", "city": "Mangalore", "coordinates": [12.9141, 74.8560], "contact": "+91-824-2201020" },
+
+  { "name": "Dr. Shashank Nayak", "specialty": "Cardiology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240201" },
+  { "name": "Dr. Megha Shetty", "specialty": "Dermatology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240202" },
+  { "name": "Dr. Harish Rao", "specialty": "Orthopedics", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240203" },
+  { "name": "Dr. Pooja Bhat", "specialty": "Pediatrics", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240204" },
+  { "name": "Dr. Akshay Pai", "specialty": "General Medicine", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240205" },
+
+  { "name": "Dr. Rashmi Shenoy", "specialty": "Gynecology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240206" },
+  { "name": "Dr. Vishal Kumar", "specialty": "Neurology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240207" },
+  { "name": "Dr. Anusha Nayak", "specialty": "ENT", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240208" },
+  { "name": "Dr. Rohit D'Souza", "specialty": "Psychiatry", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240209" },
+  { "name": "Dr. Preethi Rao", "specialty": "Endocrinology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240210" },
+
+  { "name": "Dr. Sandeep Shetty", "specialty": "Urology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240211" },
+  { "name": "Dr. Divya Fernandes", "specialty": "Oncology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240212" },
+  { "name": "Dr. Abhishek Pai", "specialty": "Nephrology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240213" },
+  { "name": "Dr. Shwetha Shenoy", "specialty": "Pulmonology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240214" },
+  { "name": "Dr. Sudhir Bhat", "specialty": "Gastroenterology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240215" },
+
+  { "name": "Dr. Keerthi Nayak", "specialty": "Rheumatology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240216" },
+  { "name": "Dr. Aditya Shetty", "specialty": "Hematology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240217" },
+  { "name": "Dr. Sunitha Rao", "specialty": "Ophthalmology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240218" },
+  { "name": "Dr. Naveen Kumar", "specialty": "Dental", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240219" },
+  { "name": "Dr. Lakshmi D'Souza", "specialty": "Physiotherapy", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240220" },
+
+  { "name": "Dr. Shashank Nayak", "specialty": "Cardiology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240201" },
+  { "name": "Dr. Megha Shetty", "specialty": "Dermatology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240202" },
+  { "name": "Dr. Harish Rao", "specialty": "Orthopedics", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240203" },
+  { "name": "Dr. Pooja Bhat", "specialty": "Pediatrics", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240204" },
+  { "name": "Dr. Akshay Pai", "specialty": "General Medicine", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240205" },
+
+  { "name": "Dr. Rashmi Shenoy", "specialty": "Gynecology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240206" },
+  { "name": "Dr. Vishal Kumar", "specialty": "Neurology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240207" },
+  { "name": "Dr. Anusha Nayak", "specialty": "ENT", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240208" },
+  { "name": "Dr. Rohit D'Souza", "specialty": "Psychiatry", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240209" },
+  { "name": "Dr. Preethi Rao", "specialty": "Endocrinology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240210" },
+
+  { "name": "Dr. Sandeep Shetty", "specialty": "Urology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240211" },
+  { "name": "Dr. Divya Fernandes", "specialty": "Oncology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240212" },
+  { "name": "Dr. Abhishek Pai", "specialty": "Nephrology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240213" },
+  { "name": "Dr. Shwetha Shenoy", "specialty": "Pulmonology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240214" },
+  { "name": "Dr. Sudhir Bhat", "specialty": "Gastroenterology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240215" },
+
+  { "name": "Dr. Keerthi Nayak", "specialty": "Rheumatology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240216" },
+  { "name": "Dr. Aditya Shetty", "specialty": "Hematology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240217" },
+  { "name": "Dr. Sunitha Rao", "specialty": "Ophthalmology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240218" },
+  { "name": "Dr. Naveen Kumar", "specialty": "Dental", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240219" },
+  { "name": "Dr. Lakshmi D'Souza", "specialty": "Physiotherapy", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240220" },
+
+  { "name": "Dr. Vivekananda Shetty", "specialty": "Critical Care", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240221" },
+  { "name": "Dr. Harini Rao", "specialty": "Radiology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240222" },
+  { "name": "Dr. Nishanth Pai", "specialty": "Sports Medicine", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240223" },
+  { "name": "Dr. Aparna D'Souza", "specialty": "Plastic Surgery", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240224" },
+  { "name": "Dr. Jyothi Bhat", "specialty": "Pathology", "city": "Moodbidri", "coordinates": [13.0656, 74.9951], "contact": "+91-8258-240225" }
+
+]
